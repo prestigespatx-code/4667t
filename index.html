@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Auto Spa | Exclusive Detailing</title>
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --black: #000000;
+            --glass: rgba(0, 0, 0, 0.75);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            /* REPLACE '1388.png' WITH YOUR ACTUAL IMAGE LINK 
+               (e.g., https://yourdomain.com/1388.png) 
+            */
+            background: url('1388.png') no-repeat center center fixed;
+            background-size: cover;
+            line-height: 1.6;
+        }
+
+        /* LOGO HEADER SECTION */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+        }
+
+        .logo-text {
+            font-size: 2.5em;
+            letter-spacing: 6px;
+            margin: 0;
+            font-weight: 800;
+            color: var(--gold);
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .logo-subtext {
+            letter-spacing: 3px;
+            font-size: 0.9em;
+            color: #ccc;
+            text-transform: uppercase;
+        }
+
+        /* GLASS TILES */
+        .tile {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 550px;
+            border-radius: 4px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+        }
+
+        h2 {
+            color: var(--gold);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 10px;
+        }
+
+        /* FORM ELEMENTS */
+        input, select {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid #444;
+            color: white;
+            box-sizing: border-box;
+            border-radius: 2px;
+        }
+
+        input:focus {
+            border-color: var(--gold);
+            outline: none;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .booking-btn {
+            background: var(--gold);
+            color: black;
+            border: none;
+            padding: 18px;
+            width: 100%;
+            font-weight: 900;
+            letter-spacing: 2px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .booking-btn:hover {
+            background: #fff;
+            letter-spacing: 4px;
+        }
+
+        /* STICKY FOOTER */
+        .sticky-book {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: #000;
+            color: var(--gold);
+            text-align: center;
+            padding: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border-top: 2px solid var(--gold);
+        }
+
+        #chatBubble {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: var(--gold);
+            color: black;
+            padding: 15px 25px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="logo-text">PRESTIGE AUTO SPA</h1>
+    <div class="logo-subtext">Premium Car Detailing</div>
+</header>
+
+<div class="tile">
+    <h2>Private Client Access</h2>
+    <p style="text-align:center;">
+        Operating strictly by appointment in Huntsville, Texas. We provide precision restoration for the world's finest automobiles.
+    </p>
+    <div style="background: rgba(212, 175, 55, 0.1); border: 1px dashed var(--gold); padding: 15px; text-align: center; color: var(--gold); font-weight: bold;">
+        6 PRIVATE SLOTS REMAINING THIS WEEK
+    </div>
+</div>
+
+<div class="tile" id="booking">
+    <h2>Request Invitation</h2>
+    <form>
+        <input type="text" placeholder="FULL NAME" required>
+        <input type="text" placeholder="VEHICLE YEAR / MAKE / MODEL" required>
+        <select>
+            <option>BASELINE SESSION ($85)</option>
+            <option>CERAMIC PROTECTION ($210)</option>
+            <option>ULTIMATE RESTORATION ($460)</option>
+        </select>
+        <button type="button" class="booking-btn">Submit Application</button>
+    </form>
+</div>
+
+<div class="tile" style="margin-bottom: 120px; text-align: center; font-style: italic;">
+    "The level of detail is unmatched. It looks better than the day it left the showroom floor."
+    <p style="color: var(--gold); font-style: normal; font-weight: bold; margin-top: 10px;">— VERIFIED PRIVATE CLIENT</p>
+</div>
+
+<a href="#booking" class="sticky-book">REQUEST APPOINTMENT</a>
+
+<div id="chatBubble">CONCIERGE</div>
+
+</body>
+</html>
